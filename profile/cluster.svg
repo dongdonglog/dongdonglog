@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">Donglog · AI Infra × Kubernetes</title>
+  <desc id="desc">Platform engineer. A Kubernetes wheel floats above three interconnected GPU servers.</desc>
+  <style>
+    .label { font: 700 23px "SFMono-Regular", Consolas, "Liberation Mono", monospace; letter-spacing: 3.8px }
+    .name { font: 700 128px Arial, "Liberation Sans", sans-serif; letter-spacing: -6px }
+    .focus { font: 600 47px Arial, "Liberation Sans", sans-serif; letter-spacing: -1.3px }
+    .packet { stroke-dasharray: 7 89; stroke-dashoffset: 22 }
+    @keyframes route { to { stroke-dashoffset: -170 } }
+    @keyframes pulse { 50% { opacity: .3 } }
+    @media (prefers-reduced-motion: no-preference) {
+      .packet { animation: route 4.6s linear 1 }
+      .light { animation: pulse 2.3s ease-in-out 2 }
+    }
+    @media (max-width: 560px) {
+      .label { font-size: 29px; letter-spacing: 2px }
+      .focus { font-size: 50px }
+    }
+  </style>
+  <defs>
+    <linearGradient id="sky" x2="1" y2=".25">
+      <stop stop-color="#070e1e"/>
+      <stop offset=".58" stop-color="#091733"/>
+      <stop offset="1" stop-color="#07112a"/>
+    </linearGradient>
+    <radialGradient id="aura">
+      <stop stop-color="#115af5" stop-opacity=".54"/>
+      <stop offset="1" stop-color="#1055f9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tint">
+      <stop stop-color="#60f7d4"/>
+      <stop offset="1" stop-color="#83cbff"/>
+    </linearGradient>
+    <linearGradient id="fade">
+      <stop stop-color="white" stop-opacity="0"/>
+      <stop offset=".55" stop-color="white" stop-opacity=".07"/>
+      <stop offset=".8" stop-color="white" stop-opacity=".9"/>
+      <stop offset="1" stop-color="white" stop-opacity=".45"/>
+    </linearGradient>
+    <pattern id="grid" width="104" height="52" patternUnits="userSpaceOnUse">
+      <path d="M0 0 104 52M104 0 0 52" fill="none" stroke="#428bff" stroke-opacity=".27"/>
+      <circle cx="52" cy="26" r="1.8" fill="#479bff" opacity=".65"/>
+    </pattern>
+    <mask id="mask"><rect width="1200" height="360" fill="url(#fade)"/></mask>
+    <clipPath id="canvas"><rect width="1200" height="360" rx="24"/></clipPath>
+    <linearGradient id="face" x2="1" y2=".5">
+      <stop stop-color="#21488b"/><stop offset="1" stop-color="#112760"/>
+    </linearGradient>
+    <linearGradient id="lid" x1=".3" y1="0" x2=".75" y2="1">
+      <stop stop-color="#2150b6"/><stop offset="1" stop-color="#102860"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="0" y2="1">
+      <stop stop-color="#34ecff" stop-opacity="0"/><stop offset="1" stop-color="#40d0ff" stop-opacity=".45"/>
+    </linearGradient>
+    <linearGradient id="blue" x1=".3" y1="0" x2=".7" y2="1">
+      <stop stop-color="#3f9afa"/><stop offset="1" stop-color="#1744dc"/>
+    </linearGradient>
+    <filter id="glow" x="-55%" y="-55%" width="210%" height="210%">
+      <feGaussianBlur stdDeviation="4"/>
+    </filter>
+    <g id="board" stroke-linejoin="round">
+      <path d="M-73 0 0 36.5 73 0V16L0 52.5-73 16Z" fill="#081736" stroke="#467df9" stroke-width="1.5"/>
+      <path d="M-73 0 0 36.5V52.5L-73 16Z" fill="url(#face)" stroke="#5d9cff"/>
+      <path d="M0-36.5 73 0 0 36.5-73 0Z" fill="url(#lid)" stroke="#7abfff" stroke-width="1.8"/>
+      <g transform="translate(-65 8) skewY(26.565)">
+        <rect width="33" height="7" rx="1.5" fill="#071735"/>
+        <path d="M5 1v5m5-5v5m5-5v5m5-5v5m5-5v5" stroke="#3f77da" stroke-width="2.2"/>
+        <path d="M44 3.5h4m6 0h4" stroke="#60ffde" stroke-linecap="round" stroke-width="3.2"/>
+      </g>
+      <g transform="translate(9 37) skewY(-26.565)">
+        <path d="M0 3h55" stroke="#193975" stroke-width="5"/>
+        <path d="M1 3h24m4 0h13" stroke="#4acfff" stroke-width="3.2"/>
+      </g>
+    </g>
+    <g id="die" stroke-linejoin="round">
+      <path d="M-13 0 0-6.5 13 0V4L0 10.5-13 4Z" fill="#102d60" stroke="#5ff5dc"/>
+      <path d="M-13 0 0-6.5 13 0 0 6.5Z" fill="#44e5cb" stroke="#9dfffe" stroke-width="1.5"/>
+      <path d="M-7 0 0-3.5 7 0 0 3.5Z" fill="#116a86"/>
+    </g>
+    <g id="node">
+      <path d="M-78 47 0 8 78 47 0 86Z" fill="#010a21" opacity=".8"/>
+      <use xlink:href="#board" y="22"/>
+      <use xlink:href="#board"/>
+      <path d="M0-29 58 0 0 29-58 0Z" fill="#091d46" stroke="#42bffa" stroke-width="1.5"/>
+      <path d="M-46-5 12 24M-12-24 46 5M-46 5 12-24M-12 24 46-5" stroke="#26868f" stroke-width="2"/>
+      <use xlink:href="#die" x="-20" y="-2"/>
+      <use xlink:href="#die" x="20" y="-2"/>
+      <use xlink:href="#die" y="-12"/>
+      <use xlink:href="#die" y="8"/>
+    </g>
+    <path id="links" d="M894 180 708 273 630 234 630 185 690 155M894 180 1080 273 1158 234 1158 185 1098 155M894 180 894 278M690 155 805 97 894 142 983 97 1098 155M690 155 894 257 1098 155"/>
+    <g id="spoke" fill="#f0fdff">
+      <path d="M-3-37Q-3-40 0-40T3-37L2-31 4-28 2-24 3-7H-3L-2-24-4-28-2-31Z"/>
+    </g>
+    <g id="spark" fill="none" stroke="#7ecfff" stroke-width="1.7">
+      <path d="M0-5V5M-5 0H5"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#canvas)">
+    <rect width="1200" height="360" fill="url(#sky)"/>
+    <ellipse cx="894" cy="159" rx="385" ry="280" fill="url(#aura)"/>
+    <rect width="1200" height="360" fill="url(#grid)" mask="url(#mask)"/>
+    <g fill="none" stroke="#397df5" stroke-width="1.4" opacity=".56">
+      <path d="M545-17 706 64 834 0M565-17 706 54 830-8M970-12 1098 52 1224-11M964-5 1098 62 1220 1"/>
+      <path d="M528 361 622 314 737 372M554 361 622 327 726 379M1130 381 1052 342 1210 263M1110 381 1032 342 1210 253"/>
+      <path d="M690 155 510 65H480M1098 155 1220 94"/>
+    </g>
+    <g fill="#569cff">
+      <circle cx="480" cy="65" r="3"/>
+      <circle cx="706" cy="64" r="3"/><circle cx="1098" cy="62" r="3"/>
+      <circle cx="622" cy="314" r="3"/>
+    </g>
+    <use xlink:href="#spark" x="605" y="101"/>
+    <use xlink:href="#spark" x="784" y="48"/>
+    <use xlink:href="#spark" x="1041" y="304"/>
+    <use xlink:href="#spark" x="765" y="321"/>
+    <use xlink:href="#spark" x="1001" y="59"/>
+
+    <!-- Packet paths and GPU workers -->
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <use xlink:href="#links" stroke="#1cbbff" stroke-width="6" opacity=".65" filter="url(#glow)"/>
+      <use xlink:href="#links" stroke="#33bafa" stroke-width="2.4"/>
+      <use xlink:href="#links" class="packet" stroke="#acfff5" stroke-width="4.5"/>
+    </g>
+    <use xlink:href="#node" x="690" y="155"/>
+    <use xlink:href="#node" x="1098" y="155"/>
+    <use xlink:href="#node" x="894" y="259"/>
+
+    <!-- Kubernetes control plane -->
+    <g transform="translate(894 173)">
+      <path d="M-92 0 0-46 92 0V12L0 58-92 12Z" stroke="#609cff" stroke-width="2" fill="#071a50"/>
+      <path d="M-92 0 0-46 92 0 0 46Z" stroke="#93e7ff" stroke-width="2.3" fill="url(#lid)"/>
+      <path d="M-74 0 0-37 74 0 0 37Z" stroke="#37d8f9" stroke-width="1.7" fill="#072a73"/>
+      <ellipse rx="47" ry="20" fill="#159cf3" class="light" filter="url(#glow)"/>
+      <ellipse rx="42" ry="16" fill="#126dd0" stroke="#89faff" stroke-width="2.2"/>
+      <path d="M-42 0-61-76H61L42 0Q0 32-42 0" fill="url(#beam)"/>
+      <path d="M-32-57V0M-16-64V8M0-53V12M16-64V8M32-57V0" stroke="#76fffa" stroke-width="1.5" opacity=".6"/>
+    </g>
+    <g transform="translate(894 89) scale(1.2)" stroke-linejoin="round">
+      <path d="M0-52 41-32 51 12 23 47H-23L-51 12-41-32Z" fill="#2879ff" stroke="#39bfff" stroke-width="6" filter="url(#glow)"/>
+      <path d="M0-52 41-32 51 12 23 47H-23L-51 12-41-32Z" fill="url(#blue)" stroke="#87dcff" stroke-width="2.8"/>
+      <circle r="29" stroke="#f0fdff" stroke-width="5.4" fill="none"/>
+      <use xlink:href="#spoke"/>
+      <use xlink:href="#spoke" transform="rotate(51.429)"/>
+      <use xlink:href="#spoke" transform="rotate(102.857)"/>
+      <use xlink:href="#spoke" transform="rotate(154.286)"/>
+      <use xlink:href="#spoke" transform="rotate(205.714)"/>
+      <use xlink:href="#spoke" transform="rotate(257.143)"/>
+      <use xlink:href="#spoke" transform="rotate(308.571)"/>
+      <circle r="10" fill="#f0fdff"/><circle r="4.6" fill="#1b58e8"/>
+    </g>
+
+    <!-- Profile -->
+    <g transform="translate(62 0)">
+      <path d="m3 58 10 9-10 9m18 0h15" stroke="#5af4d3" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <text x="54" y="76" class="label" fill="#b1ccee">PLATFORM ENGINEER</text>
+      <text x="-5" y="207" class="name" textLength="444" lengthAdjust="spacingAndGlyphs" fill="#f6fbff">Donglog</text>
+      <rect x="459" y="194" width="53" height="13" rx="2" fill="#59f6d4" class="light"/>
+      <text x="0" y="296" class="focus" fill="url(#tint)">AI Infra × Kubernetes</text>
+    </g>
+  </g>
+</svg>
